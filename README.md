@@ -2,7 +2,7 @@
 
 ### Desenvolvedor Full Stack | Engenharia de Software
 
-Desenvolvedor Full Stack apaixonado por tecnologia, arquitetura de software e criação de soluções digitais. Trabalho principalmente com JavaScript, TypeScript, React, Next.js e Node.js, sempre buscando desenvolver aplicações escaláveis, eficientes e com excelente experiência de usuário.
+Desenvolvedor Full Stack apaixonado por tecnologia, arquitetura de software e criação de soluções digitais. Trabalho principalmente com JavaScript, TypeScript, React, Next.js, Node.js e C#, sempre buscando desenvolver aplicações escaláveis, eficientes e com excelente experiência de usuário.
 
 ---
 
