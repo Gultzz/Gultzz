@@ -18,7 +18,7 @@ Desenvolvedor Full Stack apaixonado por tecnologia, arquitetura de software e cr
 
 ## Tecnologias e habilidades
 
-![Tecnologias](https://skills.syvixor.com/api/icons?i=html,css,js,ts,nodejs,react,nextjs,reactnative,angular,angularjs,nestjs,expressjs,tailwind,expo,laravel,csharp,dotnet,php,java,rust,mysql,postgres,supabase,git,github,gitlab,azure,docker,figma,d3js,reanimated,skia,zustand,redux,jest,testinglibrary&perline=10&radius=40)
+![Tecnologias](https://skills.syvixor.com/api/icons?i=html,css,js,ts,nodejs,react,nextjs,reactnative,angular,nestjs,expressjs,tailwind,expo,laravel,csharp,dotnet,php,java,mysql,postgres,supabase,git,github,gitlab,azure,docker,figma,d3js,reanimated,skia,zustand,redux,jest,testinglibrary&perline=10&radius=40)
 
 ---
 
