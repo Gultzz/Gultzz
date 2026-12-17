@@ -1,58 +1,72 @@
+# Gustavo Schultz
 
-```JS
+### Desenvolvedor Full Stack | Engenharia de Software
 
-const person = {
-    name: "Gustavo Schultz",
-    age: 20,
-    skills: [
-        "HTML", "CSS", "Javascript", "Typescript", "NodeJS", "ReactJS",
-        "NextJS", "React Native", "Git", "Github", "GitLab", "Figma",
-        "Express", "Docker", "NestJS", "MySQL", "AngularJS", "Angular",
-        "D3.JS", "C#"
-    ]
-}
-
-```
+Desenvolvedor Full Stack apaixonado por tecnologia, arquitetura de software e criação de soluções digitais. Trabalho principalmente com JavaScript, TypeScript, React, Next.js e Node.js, sempre buscando desenvolver aplicações escaláveis, eficientes e com excelente experiência de usuário.
 
 ---
-    
-### Skills
 
-<img align="left" alt="HTML 5" width="35px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" />
+## Sobre mim
 
-<img align="left" alt="CSS 3" width="35px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" />
+- Desenvolvedor Full Stack com mais de 5 anos de experiência.
+- Foco em desenvolvimento Frontend e arquitetura de aplicações.
+- Experiência com aplicações Web e Mobile.
+- Interesse em performance, escalabilidade, boas práticas e arquitetura de software.
+- Sempre aprendendo novas tecnologias e explorando soluções inovadoras.
 
-<img align="left" alt="Javascript" width="35px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" />
+---
 
-<img align="left" alt="Typescript" width="35px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" />
-    
-<img align="left" alt="NodeJS" width="35px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" />
+## Tecnologias e habilidades
 
-<img align="left" alt="ReactJS" width="35px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" />
+![Tecnologias](https://skills.syvixor.com/api/icons?i=html,css,js,ts,nodejs,react,nextjs,reactnative,angular,angularjs,nestjs,expressjs,tailwind,expo,laravel,csharp,dotnet,php,java,rust,mysql,postgres,supabase,git,github,gitlab,azure,docker,figma,d3js,reanimated,skia,zustand,redux,jest,testinglibrary&perline=10&radius=40)
 
-<img align="left" alt="NestJS" width="35px" src="https://github.com/devicons/devicon/blob/v2.15.1/icons/nextjs/nextjs-original.svg" />
-    
-<img align="left" alt="Git" width="35px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" />
+---
 
-<img align="left" alt="Github" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
+## Projetos em destaque
 
-<img align="left" alt="Gitlab" width="35px" src="https://github.com/devicons/devicon/blob/v2.15.1/icons/gitlab/gitlab-original.svg" />
+### Boodfy
 
-<img align="left" alt="Figma" width="35px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" />
+Plataforma de leitura digital e estudos, desenvolvida para proporcionar uma experiência moderna de leitura e aprendizado.
 
-<img align="left" alt="Express" width="35px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" />
+<p>
+  <a href="https://boodfy.com">
+    <img src="https://img.shields.io/badge/🌐_Acessar_site-202124?style=for-the-badge&labelColor=202124" alt="Acessar site do Boodfy"/>
+  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.boodfy.mobile">
+    <img src="https://img.shields.io/badge/Play_Store-202124?style=for-the-badge&logo=googleplay&logoColor=34A853" height="45" alt="Disponível no Google Play"/>
+  </a>
+</p>
 
-<img align="left" alt="Docker" width="35px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" />
+### Bootter
 
-<img align="left" alt="NestJS" width="35px" src="https://github.com/devicons/devicon/blob/v2.15.1/icons/nestjs/nestjs-plain.svg" />
+Projeto de desenvolvimento web com foco em uma experiência digital moderna.
 
-<img align="left" alt="MySQL" width="35px" src="https://github.com/devicons/devicon/blob/v2.15.1/icons/mysql/mysql-plain.svg" />
+<p>
+  <a href="https://bootter.vercel.app">
+    <img src="https://img.shields.io/badge/🌐_Acessar_site-202124?style=for-the-badge&labelColor=202124" alt="Acessar site do Bootter"/>
+  </a>
+</p>
 
-<img align="left" alt="AngularJS" width="35px" src="https://github.com/devicons/devicon/blob/v2.15.1/icons/angularjs/angularjs-original.svg" />
+---
 
-<img align="left" alt="D3.JS" width="35px" src="https://github.com/devicons/devicon/blob/v2.15.1/icons/d3js/d3js-original.svg" />
+## Entre em contato
 
-<img align="left" alt="C#" width="35px" src="https://github.com/devicons/devicon/blob/v2.15.1/icons/csharp/csharp-original.svg" />
+<p>
+  <a href="https://github.com/Gultzz">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://gultzz.github.io/">
+    <img src="https://img.shields.io/badge/Portfólio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfólio"/>
+  </a>
+</p>
 
- 
- 
+---
+
+<div align="center">
+
+*Transformando ideias em soluções, evoluindo constantemente e construindo o futuro através da tecnologia.*
+
+</div>
